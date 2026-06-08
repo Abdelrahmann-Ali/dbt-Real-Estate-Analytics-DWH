@@ -310,10 +310,10 @@ order by d.year, d.month;
 ---
 Here are some insights:
 
-<img width="1280" height="711" alt="8" src="https://github.com/user-attachments/assets/6a21fc58-95d9-4f0c-93b2-d55cc1b01fa3" />
+<img width="1280" height="711" alt="8" src="./Screenshots/Real_Estate_Dashboard.png" />
 
-<img width="1271" height="716" alt="7" src="https://github.com/user-attachments/assets/6cc6c787-64e3-429f-b176-e5ed42745c4a" />
+<img width="1271" height="716" alt="7" src="./Screenshots/Real_Estate_Dashboard_2.png" />
 
-<img width="1277" height="720" alt="9" src="https://github.com/user-attachments/assets/53b91233-8672-4d61-b176-f720238e28cf" />
+<img width="1277" height="720" alt="9" src="./Screenshots/Real_Estate_Dashboard_3.png" />
 
 
